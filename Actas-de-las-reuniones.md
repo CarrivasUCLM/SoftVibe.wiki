@@ -1,0 +1,13 @@
+# ACTA DEL DÍA 3/10/19
+https://drive.google.com/open?id=17yw5r4z4QubETABtGOWqVTTG9VUf0XAgYTM4XQk9CLQ
+
+# ACTA DEL DÍA 8/10/19
+https://drive.google.com/open?id=1vNew7qR0PJAH_37lS6Ic40wUV9saU3ljnRtQTKBUBnU
+
+# ACTA DEL DÍA 15/10/19
+https://drive.google.com/open?id=1D6TEbmLdjWZvOpyxyDm4fvMGsjYIv-PINEW7SoL6_28
+
+# ACTA DEL DÍA 29/10/19
+https://drive.google.com/open?id=1qhZTms2kOcLP4yWY_DgWxwan5de9A3rER6IvYbXQ3Oo
+
+
