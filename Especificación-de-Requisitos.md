@@ -1,2 +1,8 @@
+#####Versión 1.1.0
 Tras identificar las necesidades de nuestros clientes, hemos analizado los requisitos y hemos realizado un proyecto en Visual Paradigm v16.0. En este proyecto se ha realizado un análisis textual, en el cual se han identificado los requisitos funcionales del sistema y los actores que participan en él. Con este primer análisis hemos diseñado una primera versión del Diagrama de Casos de Uso del sistema. 
 Con toda esta información hemos creado un documento que contiene todo lo realizado en el proyecto de Visual Paradigm, hemos priorizado los Casos de Uso y a cada uno le corresponde una iteración. El documento resultante es el siguiente: https://drive.google.com/open?id=1AyYfnVMZaYiAUqocqbRgh_XVCx9tycgPcxzaHaM2ZVc
+
+#####Versión 1.2.0
+Después de haber creado el Diagrama General de Casos de Uso, se han editado las especificaciones de nuestro proyecto en Visual Paradigm. En la herramienta, se han añadido las iteraciones totales que tendrá el proyecto según la planificación, los participantes del grupo que serán los futuros autores en cada iteración, las versiones con las cuales se trabajará y se espera tener y las prioridades que hemos previsto en la planificación que irán del 1 al 5. Todas estas especificaciones posteriormente se otorgarán a las distintas fases de cada iteración. Posteriormente, hemos creado un documento con la herramienta a partir del Análisis de Requisitos y del Diagrama General de Casos de Uso. A continuación, se adjuntan ambos archivos.
+- Documentación de Recogida de Requisitos: https://drive.google.com/file/d/17Yq1B_2kky1D41pcyY7rUywF89wmXNLy/view?usp=sharing
+- Archivo Visual Paradigm: https://drive.google.com/drive/folders/1Ub4z_UMCWO29ITnQ3MYpwTrc9tmqxX_B?usp=sharing
