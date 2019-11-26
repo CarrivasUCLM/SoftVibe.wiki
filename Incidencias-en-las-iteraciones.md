@@ -16,3 +16,6 @@ Comenzó y terminó en la fecha establecida sin ningún incidente.
 
 ### Iteración 5
 Se realizó de forma correcta dentro de la fecha definida para esta iteración.
+
+### Iteración 6
+Se realizó de forma correcta dentro de la fecha definida para esta iteración.
