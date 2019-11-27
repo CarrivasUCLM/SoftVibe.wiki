@@ -19,3 +19,6 @@ Se realizó de forma correcta dentro de la fecha definida para esta iteración.
 
 ### Iteración 6
 Se realizó de forma correcta dentro de la fecha definida para esta iteración.
+
+### Iteración 7
+Se realizó de forma correcta dentro de la fecha definida para esta iteración.
