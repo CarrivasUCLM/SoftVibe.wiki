@@ -1,0 +1,2 @@
+En esta Iteración se realizara el caso de uso de Imprimir recibo. La documentación se encuentra en el siguiente enlace.
+[Documento Iteracion 6](https://drive.google.com/open?id=1gf6GFtQS-5ulyMTvWwzZLGLyhRjhFkKY)
