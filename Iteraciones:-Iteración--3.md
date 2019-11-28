@@ -1,1 +1,1 @@
-En esta Iteración se realizara el caso de uso de Generar lista con piezas de recambio. La documentación se encuentra en el siguiente enlace [Documento Iteracion 3](https://drive.google.com/open?id=1x8UpMHUWFt_kC6WV4LsjCyHlNorpT-fK)
+En esta Iteración se realizara el caso de uso de Generar lista con piezas de recambio. La documentación se encuentra en el siguiente enlace [Documento Iteración 3](https://drive.google.com/open?id=1x8UpMHUWFt_kC6WV4LsjCyHlNorpT-fK)
