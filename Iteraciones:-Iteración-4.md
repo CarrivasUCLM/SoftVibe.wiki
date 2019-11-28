@@ -5,7 +5,7 @@ En esta iteración se realizara el caso de uso de Visualizar el estado del box.
 Cuando el mecánico entra en un box, debe seleccionar el número de box en el dispositivo, y automáticamente se guarda la hora en la que empieza a dedicarle atención a los clientes en cada uno de los estados.
 ## Diagrama de casos de uso:
 
-![](https://drive.google.com/open?id=1idq7xEMjpHXkgvHNarZIVAM05OjghA_c)
+![](https://drive.google.com/file/d/1idq7xEMjpHXkgvHNarZIVAM05OjghA_c/view?usp=sharing)
  
 Hasta este momento llevamos realizados los 3 primeros casos de uso:” Gestionar los boxes”,” Seleccionar número de box”, “Generar lista con piezas de recambio”. En esta iteración realizaremos el caso de uso 4: “Visualizar estado del box”.
 ## Diagrama de Secuencia:
