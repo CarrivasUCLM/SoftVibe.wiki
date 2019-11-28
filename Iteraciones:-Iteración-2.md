@@ -1,0 +1,2 @@
+En esta Iteración se realizara el caso de uso de Seleccionar el número de box. La documentación se encuentra en el siguiente enlace.
+[Documento Iteracion 2](https://drive.google.com/open?id=16-DyOv5zxw2VA8xAkz4DkEdwTk0l8Sel)
