@@ -1,0 +1,1 @@
+En esta Iteración se realizara el caso de uso de Gestionar el Box. La documentación se encuentra en el siguiente enlace.
