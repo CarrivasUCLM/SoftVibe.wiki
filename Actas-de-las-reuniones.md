@@ -16,3 +16,5 @@ https://drive.google.com/open?id=1t4_OdmOeyyAT2GFVi-bQ-KR_3dmNI0I6RMYHjwyo5T8
 ### ACTA DEL DÍA 12/11/19
 https://drive.google.com/open?id=1-Qjd2MSif5hDPAlUujuzKf-XUaAf1vAoPbik3Bl4Qxk
 
+### ACTA DEL DÍA 26/11/19
+https://drive.google.com/open?id=1ZX8Up5RSAloMzr7RHsqClSdi_hPLdQikNRby4yRY5vQ
