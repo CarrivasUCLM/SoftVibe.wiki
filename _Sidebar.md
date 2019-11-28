@@ -3,7 +3,7 @@
 * [Planificación][planificacion]
 * [Especificación de Requisitos][requisitos]
 * [Iteraciones][iteraciones]
-  * [Iteracion 3](it3)
+  * [Iteracion 3][it3]
 * [Incidencias en las Iteraciones][incidencias]
 * [Actas Reuniones][actas]
 
