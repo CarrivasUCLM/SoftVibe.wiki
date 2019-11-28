@@ -2,14 +2,7 @@
 * [Home][home]
 * [Planificación][planificacion]
 * [Especificación de Requisitos][requisitos]
-* Iteraciones
-** [Iteracion 1]
-** [Iteracion 2]
-** [Iteracion 3]
-** [Iteracion 4]
-** [Iteracion 5]
-** [Iteracion 6]
-** [Iteracion 7]
+* [Iteraciones][iteraciones]
 * [Incidencias en las Iteraciones][incidencias]
 * [Actas Reuniones][actas]
 
@@ -18,3 +11,4 @@
 [requisitos]: https://github.com/CarrivasUclm/SoftVibe/wiki/Especificaci%C3%B3n-de-Requisitos
 [incidencias]: https://github.com/CarrivasUclm/SoftVibe/wiki/Incidencias-en-las-iteraciones
 [planificacion]: https://github.com/CarrivasUclm/SoftVibe/wiki/Planificaci%C3%B3n
+[iteraciones]: https://github.com/CarrivasUclm/SoftVibe/wiki/Iteraciones
