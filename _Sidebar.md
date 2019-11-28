@@ -3,7 +3,7 @@
 * [Planificación][planificacion]
 * [Especificación de Requisitos][requisitos]
 * [Iteraciones][iteraciones]
-   *[Iteracion 3][3]
+  *[Iteracion 3](it3)
 * [Incidencias en las Iteraciones][incidencias]
 * [Actas Reuniones][actas]
 
@@ -13,4 +13,4 @@
 [incidencias]: https://github.com/CarrivasUclm/SoftVibe/wiki/Incidencias-en-las-iteraciones
 [planificacion]: https://github.com/CarrivasUclm/SoftVibe/wiki/Planificaci%C3%B3n
 [iteraciones]: https://github.com/CarrivasUclm/SoftVibe/wiki/Iteraciones
-[3]: https://github.com/CarrivasUclm/SoftVibe/wiki/Iteraciones:-Iteraci%C3%B3n--3
+[it3]: https://github.com/CarrivasUclm/SoftVibe/wiki/Iteraciones:-Iteraci%C3%B3n--3
