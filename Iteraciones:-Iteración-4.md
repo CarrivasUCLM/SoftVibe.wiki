@@ -16,7 +16,8 @@ El jefe de taller realizará una llamada al gestor del box, al cual le pasará p
 
 ## Diagrama de Clases de Uso:
  
-![](https://gyazo.com/bc7e7b430b8f0adfaa847ebb1b395918)
+![](
+https://gyazo.com/bc7e7b430b8f0adfaa847ebb1b395918)
 
 El diagrama de clases ilustra las clases correspondientes a la vista de dominio. Esta posee el gestor Box que permite visualizar el estado del box cuando se le pasa el número correspondiente del box.
 
