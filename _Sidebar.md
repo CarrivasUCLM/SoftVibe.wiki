@@ -15,4 +15,4 @@
 [planificacion]: https://github.com/CarrivasUclm/SoftVibe/wiki/Planificaci%C3%B3n
 [iteraciones]: https://github.com/CarrivasUclm/SoftVibe/wiki/Iteraciones
 [it3]: https://github.com/CarrivasUclm/SoftVibe/wiki/Iteraciones:-Iteraci%C3%B3n--3
-[it4]:
+[it4]: https://github.com/CarrivasUclm/SoftVibe/wiki/Iteraciones:-Iteración-4
