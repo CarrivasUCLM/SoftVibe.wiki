@@ -10,7 +10,7 @@
   * [Iteración 5][it5]
   * [Iteración 6][it6]
   * [Iteración 7][it7]
-* [Listado de Versiones e Infraestructura de Gestión de Cambios](https://drive.google.com/openid=1UptQcxfgTHLN2F_Awt69zEzVfl4BhSHV)
+* [Listado de Versiones e Infraestructura de Gestión de Cambios](https://drive.google.com/open?id=1UptQcxfgTHLN2F_Awt69zEzVfl4BhSHV)
 * [Incidencias en las Iteraciones][incidencias]
 * [Actas Reuniones][actas]
 
